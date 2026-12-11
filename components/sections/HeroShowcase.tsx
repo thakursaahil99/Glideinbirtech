@@ -73,7 +73,7 @@ export function HeroShowcase() {
               <span className="h-2.5 w-2.5 rounded-full bg-[#febc2e]" />
               <span className="h-2.5 w-2.5 rounded-full bg-[#28c840]" />
               <span className="mx-auto hidden h-6 w-1/3 items-center justify-center rounded-full bg-[var(--surface-2)] text-[11px] text-muted sm:flex">
-                glideinbir.vercel.app
+                glideinbir.com
               </span>
             </div>
             <div className="relative aspect-[16/10] overflow-hidden rounded-[1.2rem] sm:aspect-[16/8.5] sm:rounded-[1.5rem]">

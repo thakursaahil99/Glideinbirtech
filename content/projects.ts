@@ -47,7 +47,7 @@ export const projects: Project[] = [
       "/work/glide-in-bir/sections-3.jpg",
     ],
     accent: "#ff7a1a",
-    url: "https://glideinbir.vercel.app",
+    url: "https://glideinbir.com",
     featured: true,
     challenge:
       "Bir Billing's paragliding economy runs on WhatsApp and cash. Tandem flights, P1–P4 courses, hostels, camping and Delhi transfers are all booked separately, availability is never real-time, and there is no system of record for operators.",

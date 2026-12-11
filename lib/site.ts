@@ -9,7 +9,7 @@ function env(value: string | undefined, fallback: string) {
   return v && v.length > 0 ? v : fallback;
 }
 
-const rawUrl = env(process.env.NEXT_PUBLIC_SITE_URL, "https://glideinbir-tech.vercel.app");
+const rawUrl = env(process.env.NEXT_PUBLIC_SITE_URL, "https://tech.glideinbir.com");
 
 export const siteConfig = {
   name: "Glideinbir Tech",
@@ -35,7 +35,7 @@ export const siteConfig = {
   socials: {
     github: "https://github.com/thakursaahil99",
     linkedin: "https://www.linkedin.com/in/sahil-thakur",
-    glideinbir: "https://glideinbir.vercel.app",
+    glideinbir: "https://glideinbir.com",
   },
 } as const;
 
